@@ -64,4 +64,5 @@ int main(){
 
     std::cout << "Retire 2 : " << L.remove(2) << std::endl;
     L.print();
+    return 0;
 }
